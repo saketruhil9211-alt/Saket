@@ -1,0 +1,23 @@
+drumkit-website/
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── LICENSE
+└── assets/
+    ├── images/
+    │   ├── drumset.jpg
+    │   ├── kick.png
+    │   ├── snare.png
+    │   ├── hihat.png
+    │   ├── tom.png
+    │   ├── crash.png
+    │   └── ride.png
+    └── sounds/
+        ├── kick.mp3
+        ├── snare.mp3
+        ├── hihat.mp3
+        ├── tom.mp3
+        ├── crash.mp3
+        └── ride.mp3
